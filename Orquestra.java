@@ -18,11 +18,13 @@ public class Orquestra {
         Violino violino = new Violino("Violino");
         Piano piano = new Piano("Piano");
         Bateria bateria = new Bateria("Bateria");
+        Saxofone saxofone = new Saxofone("Saxofone");
 
         // Chama o método tocar de cada instrumento
         violino.tocar();
         piano.tocar();
         bateria.tocar();
+        saxofone.tocar();
     }
 
     // Método principal
