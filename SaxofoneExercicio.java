@@ -8,10 +8,15 @@ package atividadeN2;
  *
  * @author kenay
  */
-public class Piano extends Instrumento {
+public class SaxofoneExercicio extends InstrumentoMusical {
 
-    public Piano(String nome) {
-        super(nome);
+    public SaxofoneExercicio(String nome, String material, int quantidadeCordas) {
+        super(nome, material, quantidadeCordas); // normalmente 0 cordas
+    }
+
+    @Override
+    public void afinar() {
+        System.out.println(nome + " está afinando");
     }
 
     @Override
